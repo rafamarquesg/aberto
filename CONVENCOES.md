@@ -7,7 +7,7 @@
 Leia também `vocabulario.md`. Quem decidiu o quê e por quê: `PERSONAS_ARQUITETURA.md` (repositório `fsp`, branch `claude/dazzling-knuth-tywjx2`).
 
 ## 1. Estrutura
-Três níveis: **área / projeto / etapa** (agrupadores como `pesquisa/artigos` fazem parte da área). O nome da pasta do projeto é seu identificador e **nunca é renomeado**; só o título (em `projeto.yml`) pode mudar.
+Três níveis: **área / projeto / etapa** (agrupadores como `01_pesquisa/01_artigos` fazem parte da área). O nome da pasta do projeto é seu identificador e **nunca é renomeado**; só o título (em `projeto.yml`) pode mudar.
 Pastas migradas de outros repositórios mantêm a estrutura interna (preserva links e histórico). Projetos **novos** nascem de `_modelo/` com `scripts/novo_projeto.sh`.
 
 ## 2. Nomes de arquivo e pasta
