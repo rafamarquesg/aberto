@@ -3,6 +3,7 @@
 > **REGRA DE OURO 1: existe uma única branch, a `main`.** Não criar branches, não abrir pull request, não fazer fork. Commits pequenos e frequentes direto na `main`. Para marcar um ponto no tempo use tag (`arquivo/2026-12-entrega-x`), não branch.
 >
 > **REGRA DE OURO 2: todo texto acadêmico segue `/escrita`** (posição teórica, tom, fontes lidas na íntegra, ciclos de revisão). Texto completo: `.claude/commands/escrita.md`.
+> **REGRA DE OURO 3: toda pasta tem `README.md` com o resumo do que há nela** (o que contém, estado, datas e prazos, próximo passo). Ao criar, migrar ou alterar uma pasta, atualize o README dela na mesma hora.
 
 Leia também `vocabulario.md`. Quem decidiu o quê e por quê: `PERSONAS_ARQUITETURA.md` (repositório `fsp`, branch `claude/dazzling-knuth-tywjx2`).
 

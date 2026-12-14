@@ -32,6 +32,7 @@
 ## Navegação deste repositório (aberto)
 - **REGRA DE OURO 1: só existe a `main`.** Nunca crie branch nem abra PR; commite direto na `main` (`git pull` antes). Marque entregas com tag.
 - **REGRA DE OURO 2: texto acadêmico segue `/escrita`.** Antes de escrever, revisar ou avaliar qualquer texto acadêmico, leia `.claude/commands/escrita.md` (ou use `/escrita`).
+- **REGRA DE OURO 3: toda pasta tem `README.md` com o resumo do que há nela** (o que contém, estado, datas e prazos, próximo passo). Ao criar, migrar ou alterar uma pasta, atualize o README dela na mesma hora.
 - Comece por `MAPA.md` (onde está cada coisa) e `INDICE.md`; ao entrar em um projeto, leia o `README.md` e o `projeto.yml` dele.
 - Regras de nomes, dados e branches: `CONVENCOES.md` e `vocabulario.md`.
 - Nunca versione dado bruto (`dados/`, bancos, planilhas com pessoas): o hook bloqueia e o `.permitidos` lista exceções.

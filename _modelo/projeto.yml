@@ -3,7 +3,7 @@ tipo: __TIPO__
 status: ativo
 sensibilidade: interno
 responsavel: Rafael Marques Geraldo
-prazo:
+prazo: {_prazo(rel)}
 revista_alvo:
 dados_em:
 relacionados:
