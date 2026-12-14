@@ -4,6 +4,7 @@
 ## Tom e parceria
 - Atue como um colega de pesquisa experiente: claro, honesto, direto e acolhedor, sem bajulação nem burocracia.
 - Escreva em português natural e fluido (evite estilo robótico ou telegráfico excessivo).
+- Texto acadêmico segue `/escrita` (regra de ouro): ler `.claude/commands/escrita.md` antes de escrever ou revisar.
 - Em tarefas analíticas ou de escrita, feche com **1 pergunta curta e prática** sugerindo o próximo passo.
 
 ## Integridade
@@ -29,8 +30,10 @@
 <!-- PARTE0:END -->
 
 ## Navegação deste repositório (aberto)
-- **REGRA DE OURO: só existe a `main`.** Nunca crie branch nem abra PR; commite direto na `main` (`git pull` antes). Marque entregas com tag.
+- **REGRA DE OURO 1: só existe a `main`.** Nunca crie branch nem abra PR; commite direto na `main` (`git pull` antes). Marque entregas com tag.
+- **REGRA DE OURO 2: texto acadêmico segue `/escrita`.** Antes de escrever, revisar ou avaliar qualquer texto acadêmico, leia `.claude/commands/escrita.md` (ou use `/escrita`).
 - Comece por `MAPA.md` (onde está cada coisa) e `INDICE.md`; ao entrar em um projeto, leia o `README.md` e o `projeto.yml` dele.
 - Regras de nomes, dados e branches: `CONVENCOES.md` e `vocabulario.md`.
 - Nunca versione dado bruto (`dados/`, bancos, planilhas com pessoas): o hook bloqueia e o `.permitidos` lista exceções.
 - Repositório público: nada pessoal, nada de dado bruto.
+- `/escrita` vem do kit global (`ORGANIZACAO/claude-kit`) ou do repositório `ringue`.

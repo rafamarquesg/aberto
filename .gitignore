@@ -6,6 +6,8 @@ banco/
 *.pkl
 *.sqlite
 *.db
+# pessoal
+.claude/settings.local.json
 # lixo
 __pycache__/
 *.pyc

@@ -18,7 +18,6 @@ Repositório **público**. Só código e documentação sem dado pessoal. Relaci
 ```mermaid
 graph LR
   R["aberto"]
-  R --> n_notificai["notificai/"]
 ```
 
 ## 2. Árvore anotada
@@ -26,13 +25,11 @@ graph LR
 `vazia` = ainda sem documentos migrados.
 
 ```text
-notificai/  # NotificAI: apoio à decisão em vigilância epidemiológica hospitalar [ativo, publico]  (vazia)
 ```
 
 ## 3. Projetos
 
 | Pasta | Título | Tipo | Status | Sensibilidade | Arquivos | Origem (a migrar de) |
 |---|---|---|---|---|---|---|
-| `notificai` | NotificAI: apoio à decisão em vigilância epidemiológica hospitalar | sistema | ativo | publico | 0 | Projetos @ clever-thompson-APgG0: `NotificAI_Sistema` (111 arq.) |
 
-**Progresso da migração:** 0/1 projetos com conteúdo; 0 arquivos de conteúdo.
+**Progresso da migração:** 0/0 projetos com conteúdo; 0 arquivos de conteúdo.
