@@ -1,0 +1,23 @@
+#!/usr/bin/env bash
+# pré-commit: bloqueia dado bruto e segredo por engano. Exceções em .permitidos (um padrão por linha).
+# Burlar conscientemente: git commit --no-verify
+set -u
+RAIZ="$(git rev-parse --show-toplevel)"; cd "$RAIZ"
+PERM=(); [ -f .permitidos ] && while IFS= read -r l; do [[ -z "$l" || "$l" == \#* ]] && continue; PERM+=("$l"); done < .permitidos
+permitido() { local f="$1" p; for p in "${PERM[@]:-}"; do [ -n "$p" ] && [[ "$f" == $p ]] && return 0; done; return 1; }
+BLOQ='\.(csv|tsv|xls|xlsx|xlsm|sav|dta|rds|rdata|pkl|sqlite|db|zip|7z)$'
+[ -f .somente_publico ] && BLOQ='\.(csv|tsv|xls|xlsx|xlsm|sav|dta|rds|rdata|pkl|sqlite|db|zip|7z|pdf|doc|docx)$'
+ERR=0
+while IFS= read -r f; do
+  [ -z "$f" ] && continue
+  if [[ "${f,,}" =~ $BLOQ ]] && ! permitido "$f"; then echo "BLOQUEADO (tipo de arquivo): $f"; ERR=1; continue; fi
+  [ -f "$f" ] || continue
+  [ "$(wc -c < "$f")" -gt 2000000 ] && continue
+  if grep -Iq . "$f" 2>/dev/null; then
+    if grep -IEq '[0-9]{3}\.[0-9]{3}\.[0-9]{3}-[0-9]{2}' "$f" && ! permitido "$f"; then echo "BLOQUEADO (CPF): $f"; ERR=1; fi
+    if grep -IEq 'sk-[A-Za-z0-9]{20,}|ghp_[A-Za-z0-9]{30,}|AKIA[0-9A-Z]{16}' "$f"; then echo "BLOQUEADO (chave/segredo): $f"; ERR=1; fi
+    if [ -f .somente_publico ] && grep -IEq '[A-Za-z0-9._-]+@[A-Za-z0-9-]+\.[A-Za-z.]{2,}' "$f" && ! permitido "$f"; then echo "BLOQUEADO (e-mail em repositório público): $f"; ERR=1; fi
+  fi
+done < <(git diff --cached --name-only --diff-filter=ACM)
+[ "$ERR" = 1 ] && { echo "Corrija, mova o dado para o Drive ou liste a exceção em .permitidos."; exit 1; }
+exit 0

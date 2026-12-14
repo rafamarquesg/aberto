@@ -1,0 +1,4 @@
+# Padrões (glob) de arquivos que o hook pode deixar passar, um por linha.
+# Ex.: dicionario*.csv
+*/dicionario*.csv
+*/dicionario*.md

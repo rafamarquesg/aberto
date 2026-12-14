@@ -1,0 +1,17 @@
+# dados e segredos nunca versionados
+dados/
+banco/
+*.env
+.env*
+*.pkl
+*.sqlite
+*.db
+# lixo
+__pycache__/
+*.pyc
+node_modules/
+.venv/
+.DS_Store
+Thumbs.db
+~$*
+*.log
