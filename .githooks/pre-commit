@@ -19,5 +19,7 @@ while IFS= read -r f; do
     if [ -f .somente_publico ] && grep -IEq '[A-Za-z0-9._-]+@[A-Za-z0-9-]+\.[A-Za-z.]{2,}' "$f" && ! permitido "$f"; then echo "BLOQUEADO (e-mail em repositório público): $f"; ERR=1; fi
   fi
 done < <(git diff --cached --name-only --diff-filter=ACM)
+CL="$(ls -d *changelogs 2>/dev/null | head -1)"
+if [ -n "$CL" ] && ! git diff --cached --name-only | grep -q "^$CL/.*\.md$"; then echo "BLOQUEADO (regra de ouro 4): registre a mudança em $CL/ -> bash scripts/registrar_mudanca.sh \"título\" \"área\" \"o que mudou e por quê\""; ERR=1; fi
 [ "$ERR" = 1 ] && { echo "Corrija, mova o dado para o Drive ou liste a exceção em .permitidos."; exit 1; }
 exit 0

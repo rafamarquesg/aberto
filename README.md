@@ -4,6 +4,7 @@
 >
 > **REGRA DE OURO 2: todo texto acadêmico segue `/escrita`** (posição teórica, tom, fontes lidas na íntegra, ciclos de revisão). Texto completo: `.claude/commands/escrita.md`.
 > **REGRA DE OURO 3: toda pasta tem `README.md` com o resumo do que há nela** (o que contém, estado, datas e prazos, próximo passo). Ao criar, migrar ou alterar uma pasta, atualize o README dela na mesma hora.
+> **REGRA DE OURO 4: toda mudança é registrada em `changelogs/` (em `ringue`: `05_changelogs/`)**, num `.md` por mês, uma entrada por mudança (data, título, área, o que mudou e por quê, arquivos). Inclui edições no GitHub (branches, configurações, renomeações). Use `bash scripts/registrar_mudanca.sh "título" "área" "o que mudou e por quê"`; o hook bloqueia commit sem entrada.
 
 Repositório **público**. Reúne projetos abertos de Rafael Marques Geraldo, uma pasta por projeto, cada uma com `README.md` e `CITATION.cff`.
 
@@ -14,4 +15,7 @@ Ainda sem projetos. O NotificAI continua em [rafamarquesg/NotificAI](https://git
 
 ## Sumário
 <!-- MAPA:INICIO -->
+**Guias:** [MAPA.md](MAPA.md) · [INDICE.md](INDICE.md) · [CONVENCOES.md](CONVENCOES.md) · [vocabulario.md](vocabulario.md) · [CLAUDE.md](CLAUDE.md)
+
+- [changelogs/](changelogs/)
 <!-- MAPA:FIM -->

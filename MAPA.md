@@ -18,6 +18,7 @@ Repositório **público**. Só código e documentação sem dado pessoal. Relaci
 ```mermaid
 graph LR
   R["aberto"]
+  R --> n_changelogs["changelogs/"]
 ```
 
 ## 2. Árvore anotada
@@ -25,6 +26,7 @@ graph LR
 `vazia` = ainda sem documentos migrados.
 
 ```text
+changelogs/
 ```
 
 ## 3. Projetos
