@@ -29,6 +29,7 @@
 <!-- PARTE0:END -->
 
 ## Navegação deste repositório (aberto)
+- **REGRA DE OURO: só existe a `main`.** Nunca crie branch nem abra PR; commite direto na `main` (`git pull` antes). Marque entregas com tag.
 - Comece por `MAPA.md` (onde está cada coisa) e `INDICE.md`; ao entrar em um projeto, leia o `README.md` e o `projeto.yml` dele.
 - Regras de nomes, dados e branches: `CONVENCOES.md` e `vocabulario.md`.
 - Nunca versione dado bruto (`dados/`, bancos, planilhas com pessoas): o hook bloqueia e o `.permitidos` lista exceções.

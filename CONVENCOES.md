@@ -1,5 +1,7 @@
 # Convenções
 
+> **REGRA DE OURO: existe uma única branch, a `main`.** Não criar branches, não abrir pull request, não fazer fork. Commits pequenos e frequentes direto na `main`. Para marcar um ponto no tempo use tag (`arquivo/2026-12-entrega-x`), não branch.
+
 Leia também `vocabulario.md`. Quem decidiu o quê e por quê: `PERSONAS_ARQUITETURA.md` (repositório `fsp`, branch `claude/dazzling-knuth-tywjx2`).
 
 ## 1. Estrutura
@@ -16,8 +18,9 @@ Todo projeto tem `README.md` (objetivo, estado, próximo passo) e `projeto.yml` 
 ## 4. Dados e sensibilidade
 Dados brutos **nunca** entram no Git. Ficam no Drive restrito; o projeto guarda `dados/LEIAME.md` (onde está, quem acessa, hash) e `dicionario.csv` (variáveis, sem valores). Exceções ao bloqueio do hook: `.permitidos`. Instale o hook uma vez por clone: `bash scripts/instalar_hook.sh`.
 
-## 5. Branches
-`main` estável. Trabalho em branch `tema/descricao`. Ao encerrar: tag `arquivo/<nome>` e apagar a branch.
+## 5. Regra de ouro (branches)
+Só a `main`. Antes de commitar: `git pull`. Mensagem de commit começa com a área (`pesquisa:`, `proadi:`, `biblioteca:`). Se uma sessão do Claude criar branch por padrão, peça a ele para commitar na `main` e apague a branch criada.
+Histórico e desfazer: `git log`, `git revert`; pontos de entrega: tags.
 
 ## 6. Claude
 `CLAUDE.md` da raiz é curto. Leitura em camadas: `INDICE.md` → `README.md` do projeto → `CLAUDE.md` do projeto (só regras específicas). Em pastas pesadas, localizar com busca antes de abrir.

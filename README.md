@@ -1,5 +1,7 @@
 # aberto
 
+> **REGRA DE OURO: existe uma única branch, a `main`.** Não criar branches, não abrir pull request, não fazer fork. Commits pequenos e frequentes direto na `main`. Para marcar um ponto no tempo use tag (`arquivo/2026-12-entrega-x`), não branch.
+
 Repositório **público**. Reúne projetos abertos de Rafael Marques Geraldo, uma pasta por projeto, cada uma com `README.md` e `CITATION.cff`.
 
 Regras: sem dados pessoais ou de pacientes, sem PDFs de editoras, sem e-mails pessoais. O hook de pré-commit bloqueia esses casos (`bash scripts/instalar_hook.sh`).
