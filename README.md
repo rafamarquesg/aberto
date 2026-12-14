@@ -8,3 +8,10 @@ Regras: sem dados pessoais ou de pacientes, sem PDFs de editoras, sem e-mails pe
 **Licença:** definida projeto a projeto pelo autor (ver `LICENCA_ESCOLHER.md`); enquanto não houver arquivo `LICENSE` na pasta, nenhum uso é concedido.
 
 Projetos: `notificai/`.
+
+## Sumário
+<!-- MAPA:INICIO -->
+**Guias:** [MAPA.md](MAPA.md) · [INDICE.md](INDICE.md) · [CONVENCOES.md](CONVENCOES.md) · [vocabulario.md](vocabulario.md) · [CLAUDE.md](CLAUDE.md)
+
+- [notificai/](notificai/) — NotificAI: apoio à decisão em vigilância epidemiológica hospitalar · `ativo`
+<!-- MAPA:FIM -->

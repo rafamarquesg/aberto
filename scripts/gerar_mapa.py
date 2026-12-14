@@ -74,3 +74,21 @@ tot = sum(conteudo(d) for d in projs)
 out += [f"**Progresso da migração:** {sum(1 for d in projs if conteudo(d))}/{len(projs)} projetos com conteúdo; {tot} arquivos de conteúdo.", ""]
 (raiz / "MAPA.md").write_text("\n".join(out), encoding="utf-8")
 print(f"MAPA.md: {len(projs)} projetos, {tot} arquivos")
+
+# --- sumário com hiperlinks no README.md (entre marcadores)
+def _link_arvore(d, nivel, acc):
+    for x in subdirs(d):
+        rel = x.relative_to(raiz).as_posix()
+        y = yml(x)
+        desc = f" — {y['titulo']} · `{y.get('status','')}`" if y else ""
+        acc.append("  " * nivel + f"- [{x.name}/]({rel}/){desc}")
+        if nivel < 3: _link_arvore(x, nivel + 1, acc)
+_guias = [n for n in ["MAPA.md", "MAPA_GERAL.md", "INDICE.md", "CONVENCOES.md", "vocabulario.md", "CLAUDE.md"] if (raiz / n).exists()]
+_sum = ["**Guias:** " + " · ".join(f"[{n}]({n})" for n in _guias), ""]
+_link_arvore(raiz, 0, _sum)
+_rd = raiz / "README.md"
+if _rd.exists():
+    _t = _rd.read_text(encoding="utf-8")
+    _b = "<!-- MAPA:INICIO -->\n" + "\n".join(_sum) + "\n<!-- MAPA:FIM -->"
+    if "<!-- MAPA:INICIO -->" in _t:
+        _rd.write_text(re.sub(r"<!-- MAPA:INICIO -->.*?<!-- MAPA:FIM -->", lambda m: _b, _t, flags=re.S), encoding="utf-8")
