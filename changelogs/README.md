@@ -9,4 +9,4 @@ Registro de **toda mudança** neste repositório, inclusive edições no GitHub 
 
 | Mês | Entradas | Última mudança |
 |---|---|---|
-| [2026-12](2026-12.md) | 3 | 2026-12-14 16:14 — Edição no GitHub: branch de trabalho pendente |
+| [2026-12](2026-12.md) | 4 | 2026-12-14 16:15 — Correção do gerador de changelog |
