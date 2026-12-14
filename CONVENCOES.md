@@ -11,7 +11,7 @@ ASCII, minúsculas, `_` no lugar de espaço, sem acento. Datas `aaaa-mm-dd`. Ver
 Literatura: `autor_ano_tema.pdf` (ex.: `geronimus_2006_weathering.pdf`); chave de citação `geronimus2006weathering`.
 
 ## 3. Metadados
-Todo projeto tem `README.md` (objetivo, estado, próximo passo) e `projeto.yml` (campos do `_modelo/`). O `INDICE.md` da raiz é gerado: `python3 scripts/gerar_indice.py`. Não edite o índice à mão.
+Todo projeto tem `README.md` (objetivo, estado, próximo passo) e `projeto.yml` (campos do `_modelo/`). O `INDICE.md` e o `MAPA.md` da raiz são gerados: `python3 scripts/gerar_indice.py && python3 scripts/gerar_mapa.py`. Não edite à mão.
 
 ## 4. Dados e sensibilidade
 Dados brutos **nunca** entram no Git. Ficam no Drive restrito; o projeto guarda `dados/LEIAME.md` (onde está, quem acessa, hash) e `dicionario.csv` (variáveis, sem valores). Exceções ao bloqueio do hook: `.permitidos`. Instale o hook uma vez por clone: `bash scripts/instalar_hook.sh`.

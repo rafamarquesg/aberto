@@ -29,7 +29,7 @@
 <!-- PARTE0:END -->
 
 ## Navegação deste repositório (aberto)
-- Comece por `INDICE.md`; ao entrar em um projeto, leia o `README.md` e o `projeto.yml` dele.
+- Comece por `MAPA.md` (onde está cada coisa) e `INDICE.md`; ao entrar em um projeto, leia o `README.md` e o `projeto.yml` dele.
 - Regras de nomes, dados e branches: `CONVENCOES.md` e `vocabulario.md`.
 - Nunca versione dado bruto (`dados/`, bancos, planilhas com pessoas): o hook bloqueia e o `.permitidos` lista exceções.
 - Repositório público: nada pessoal, nada de dado bruto.
