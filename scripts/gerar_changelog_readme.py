@@ -13,4 +13,4 @@ for f in sorted(cl.glob("????-??.md"), reverse=True):
     t = f.read_text(encoding="utf-8")
     ent = re.findall(r"^## (.+)$", t, re.M)
     L.append(f"| [{f.stem}]({f.name}) | {len(ent)} | {ent[-1] if ent else ''} |")
-(cl / "README.md").write_text("\\n".join(L) + "\\n", encoding="utf-8")
+(cl / "README.md").write_text("\n".join(L) + "\n", encoding="utf-8")

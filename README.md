@@ -15,7 +15,4 @@ Ainda sem projetos. O NotificAI continua em [rafamarquesg/NotificAI](https://git
 
 ## Sumário
 <!-- MAPA:INICIO -->
-**Guias:** [MAPA.md](MAPA.md) · [INDICE.md](INDICE.md) · [CONVENCOES.md](CONVENCOES.md) · [vocabulario.md](vocabulario.md) · [CLAUDE.md](CLAUDE.md)
-
-- [changelogs/](changelogs/)
 <!-- MAPA:FIM -->
