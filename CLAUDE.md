@@ -34,6 +34,7 @@
 - **REGRA DE OURO 2: texto acadêmico segue `/escrita`.** Antes de escrever, revisar ou avaliar qualquer texto acadêmico, leia `.claude/commands/escrita.md` (ou use `/escrita`).
 - **REGRA DE OURO 3: toda pasta tem `README.md` com o resumo do que há nela** (o que contém, estado, datas e prazos, próximo passo). Ao criar, migrar ou alterar uma pasta, atualize o README dela na mesma hora.
 - **REGRA DE OURO 4: toda mudança é registrada em `changelogs/` (em `ringue`: `05_changelogs/`)**, num `.md` por mês, uma entrada por mudança (data, título, área, o que mudou e por quê, arquivos). Inclui edições no GitHub (branches, configurações, renomeações). Use `bash scripts/registrar_mudanca.sh "título" "área" "o que mudou e por quê"`; o hook bloqueia commit sem entrada.
+- **REGRA DE OURO 5: existe um único repositório de artigos, teses, livros e referências: o banco (`03_banco`, em `ringue`).** Nenhum acervo paralelo em outros repositórios; PDF e referência nova entram no banco, catalogados conforme `03_banco/CATALOGACAO.md`. Diretrizes vindas de outro chat são registradas no banco (README/CATALOGACAO), não em arquivos soltos.
 - Comece por `MAPA.md` (onde está cada coisa) e `INDICE.md`; ao entrar em um projeto, leia o `README.md` e o `projeto.yml` dele.
 - Regras de nomes, dados e branches: `CONVENCOES.md` e `vocabulario.md`.
 - Nunca versione dado bruto (`dados/`, bancos, planilhas com pessoas): o hook bloqueia e o `.permitidos` lista exceções.

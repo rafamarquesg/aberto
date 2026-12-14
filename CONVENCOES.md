@@ -5,6 +5,7 @@
 > **REGRA DE OURO 2: todo texto acadêmico segue `/escrita`** (posição teórica, tom, fontes lidas na íntegra, ciclos de revisão). Texto completo: `.claude/commands/escrita.md`.
 > **REGRA DE OURO 3: toda pasta tem `README.md` com o resumo do que há nela** (o que contém, estado, datas e prazos, próximo passo). Ao criar, migrar ou alterar uma pasta, atualize o README dela na mesma hora.
 > **REGRA DE OURO 4: toda mudança é registrada em `changelogs/` (em `ringue`: `05_changelogs/`)**, num `.md` por mês, uma entrada por mudança (data, título, área, o que mudou e por quê, arquivos). Inclui edições no GitHub (branches, configurações, renomeações). Use `bash scripts/registrar_mudanca.sh "título" "área" "o que mudou e por quê"`; o hook bloqueia commit sem entrada.
+> **REGRA DE OURO 5: existe um único repositório de artigos, teses, livros e referências: o banco (`03_banco`, em `ringue`).** Nenhum acervo paralelo em outros repositórios; PDF e referência nova entram no banco, catalogados conforme `03_banco/CATALOGACAO.md`. Diretrizes vindas de outro chat são registradas no banco (README/CATALOGACAO), não em arquivos soltos.
 
 Leia também `vocabulario.md`. Quem decidiu o quê e por quê: `PERSONAS_ARQUITETURA.md` (repositório `fsp`, branch `claude/dazzling-knuth-tywjx2`).
 

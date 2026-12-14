@@ -9,4 +9,4 @@ Registro de **toda mudança** neste repositório, inclusive edições no GitHub 
 
 | Mês | Entradas | Última mudança |
 |---|---|---|
-| [2026-12](2026-12.md) | 4 | 2026-12-14 16:15 — Correção do gerador de changelog |
+| [2026-12](2026-12.md) | 5 | 2026-12-14 16:18 — Regra de ouro 5 |
